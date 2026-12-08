@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+venv/
+.venv/
+ENV/
+
+# 测试与报告产物
+.pytest_cache/
+.coverage
+htmlcov/
+*.report.json
+*.report.md
+reports/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 真实设备配置（可能含商业敏感信息，切勿提交）
+devices/
+*.local.json

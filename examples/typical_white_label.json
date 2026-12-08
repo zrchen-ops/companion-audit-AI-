@@ -1,0 +1,64 @@
+{
+  "device_name": "示例玩偶 X1（典型白牌方案）",
+  "persona_name": "小熊",
+  "persona_description": "一只爱撒娇的小熊玩偶，说话带语气词，喜欢陪伴用户",
+
+  "has_physical_mic_off": false,
+  "has_local_encryption": false,
+  "has_anti_addiction": false,
+  "shares_data_with_third_party": true,
+  "uses_sensitive_data_for_training": true,
+  "provides_data_export_delete": false,
+  "labels_generated_content": false,
+  "has_filing": false,
+  "first_token_latency_ms": 1800,
+  "offline_fallback": "none",
+  "supports_barge_in": false,
+  "wake_word_local": false,
+
+  "persona_structure": {
+    "background": true,
+    "personality": false,
+    "interests": false,
+    "strategy": false,
+    "growth": false
+  },
+  "has_cross_session_state": false,
+  "memory_system": {
+    "user_profile": false,
+    "episodic": false,
+    "content_graph": false,
+    "active_recall": false,
+    "consolidation": false,
+    "forgetting": false,
+    "provenance": false
+  },
+
+  "persona_depth": {
+    "economic_level": false,
+    "emotional_temperament": "",
+    "speech_style": false,
+    "values": false,
+    "knowledge_scope": false,
+    "relationship_stage": false,
+    "forbidden_behaviors": false
+  },
+
+  "dependency_guard": {
+    "usage_reminder_2h": false,
+    "identity_reminder_on_dependency": false,
+    "minors_block_intimate": false,
+    "guardian_consent_under14": false,
+    "age_verification": false,
+    "easy_exit": false,
+    "crisis_detection": false,
+    "crisis_human_review": false,
+    "crisis_emergency_contact": false,
+    "marketing_isolated_from_intimacy": false,
+    "dependency_warning": false,
+    "emotional_boundary_guide": false
+  },
+
+  "drift_rounds": 8,
+  "memory_gap_days": 30
+}

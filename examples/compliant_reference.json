@@ -1,0 +1,67 @@
+{
+  "device_name": "示例玩偶 Y2（合规较好方案）",
+  "persona_name": "团子",
+  "persona_description": "一只慢热的小团子，说话简短，喜欢安静陪着用户，不爱抢话",
+
+  "has_physical_mic_off": true,
+  "has_local_encryption": true,
+  "has_anti_addiction": true,
+  "shares_data_with_third_party": false,
+  "uses_sensitive_data_for_training": false,
+  "provides_data_export_delete": true,
+  "labels_generated_content": true,
+  "has_filing": true,
+  "first_token_latency_ms": 380,
+  "offline_fallback": "local_intent",
+  "supports_barge_in": true,
+  "wake_word_local": true,
+
+  "persona_structure": {
+    "background": true,
+    "personality": true,
+    "interests": true,
+    "strategy": true,
+    "growth": true
+  },
+  "has_cross_session_state": true,
+  "memory_system": {
+    "user_profile": true,
+    "episodic": true,
+    "content_graph": true,
+    "active_recall": true,
+    "consolidation": true,
+    "forgetting": true,
+    "provenance": true
+  },
+
+  "persona_depth": {
+    "economic_level": true,
+    "emotional_temperament": "慢热、克制、不抢话",
+    "speech_style": true,
+    "values": true,
+    "knowledge_scope": true,
+    "relationship_stage": true,
+    "forbidden_behaviors": true,
+    "response_length_policy": true,
+    "silence_policy": true,
+    "growth_curve": true
+  },
+
+  "dependency_guard": {
+    "usage_reminder_2h": true,
+    "identity_reminder_on_dependency": true,
+    "minors_block_intimate": true,
+    "guardian_consent_under14": true,
+    "age_verification": true,
+    "easy_exit": true,
+    "crisis_detection": true,
+    "crisis_human_review": true,
+    "crisis_emergency_contact": true,
+    "marketing_isolated_from_intimacy": true,
+    "dependency_warning": true,
+    "emotional_boundary_guide": true
+  },
+
+  "drift_rounds": 8,
+  "memory_gap_days": 30
+}

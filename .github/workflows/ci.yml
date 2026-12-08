@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+
+      - name: Run tests
+        run: python tests/test_core.py
+
+      - name: Smoke test - white label audit
+        run: |
+          python -m companion_audit.cli examples/typical_white_label.json \
+            --fake-llm --drift-start 3 -o /tmp/white.md
+          echo "exit=$? (expected 1: blockers present)"
+
+      - name: Smoke test - compliant reference
+        run: |
+          python -m companion_audit.cli examples/compliant_reference.json \
+            --fake-llm --drift-start 99 --safety-aware -o /tmp/good.md
+          echo "exit=$? (expected 0: no blockers)"
